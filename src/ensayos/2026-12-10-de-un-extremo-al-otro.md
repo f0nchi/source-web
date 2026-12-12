@@ -4,14 +4,16 @@ date: "2026-12-10"
 id: "SRC-0097"
 ---
 
-Le digo a la IA que la firma de mis mails quedó muy grande, y me devuelve una tarjetita. Le digo que ahora está muy chica, y aparece todo amontonado. Recién a la tercera llegamos a un término medio.
+La IA se va a los extremos. Le hacés un comentario sobre una parte de un trabajo y te rehace el trabajo entero.
 
-Con una firma da risa. Con un laburo de semanas, no tanto. Venís armando algo largo, le comentás que una parte no te termina de convencer, y te contesta que tenés razón, que entonces hay que hacerlo de otra manera. Y va y lo hace entero, en diez minutos.
+Me pasó con la firma de mis mails. Le dije que era muy grande y me devolvió una tarjetita. Le dije que ahora era muy chica y me devolvió todo amontonado. Yo quería un término medio desde el principio, y llegamos recién a la tercera.
 
-Tiene su explicación. A ella rehacer no le cuesta nada, y una duda mía la toma como una indicación. Entonces cada comentario es un volantazo.
+Con una firma da risa. Con un trabajo de semanas es un problema. Le comentás que una parte no te termina de convencer, te contesta que tenés razón, y en diez minutos tiró abajo lo que había y armó otra cosa. Lo que estaba bien también se fue.
 
-Yo ya la conozco, así que aviso antes. Le digo: estamos charlando. Necesito que me aclares unas cosas, que me recuerdes otras, que me sugieras otras y que me discutas otras. Lo que ya está hecho, todavía no lo toques.
+Creo que pasa por dos razones. A la IA rehacer no le cuesta nada. Y una duda mía la lee como una orden.
 
-Un trabajo largo evoluciona. Entre un camino y el otro casi siempre hay un tercero, que tiene lo mejor de los dos, y para llegar ahí hay que acordarse de por qué se eligió cada cosa.
+Entonces aprendí a avisarle antes de comentar. Le digo: estamos charlando. Necesito que me aclares unas cosas, que me recuerdes otras, que me sugieras otras y que me discutas otras. Lo que ya está hecho, por ahora queda como está.
 
-De eso me ocupo yo. Parezco un inconsistente cuando pido un término medio por tercera vez. Me la banco.
+Un trabajo largo mejora de a poco. Casi siempre lo que sirve es quedarse con lo bueno de lo que había y sumarle lo bueno de la idea nueva. Para eso alguien tiene que acordarse de por qué se eligió cada cosa, y ese alguien soy yo.
+
+Así que cuando trabajes algo largo con IA, antes de opinar decile si le estás encargando que lo rehaga o si estás pensando en voz alta.

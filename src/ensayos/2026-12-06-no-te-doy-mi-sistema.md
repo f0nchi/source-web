@@ -4,16 +4,16 @@ date: "2026-12-06"
 id: "SRC-0095"
 ---
 
-Una fábrica de electrodomésticos puede vender con su marca o fabricar para que otro le ponga la suya. La heladera es la misma. Lo que hay en la puerta es de quien la vende.
+Cuando alguien me pide que le pase cómo laburo con IA, lo más fácil sería copiarle mi carpeta entera. Durante meses hice eso, y creo que estaba mal.
 
-Me acordé de eso armando la carpeta que comparto, porque durante meses hice otra cosa: entregaba mi sistema. Con las palabras que yo no uso, mis gustos, mi manera de cotizar, las reglas de mis marcas. Todo lo que fui ajustando para mí viajaba con ella.
+Mi carpeta tiene dos cosas mezcladas. Una es cómo está organizada: qué se guarda, dónde, cómo se le encarga un trabajo a la IA y cómo se revisa. La otra es todo lo que yo le fui cargando: las palabras que no uso, mis gustos, mi manera de cotizar, las reglas de mis marcas.
 
-Una cosa es cómo está organizado un sistema. Otra cosa es lo que ese sistema tiene cargado. Cómo se organiza, y cómo creo yo que se trabaja bien, vale la pena pasárselo a otro. Mis vicios, no.
+La primera le sirve a cualquiera. La segunda me sirve solo a mí.
 
-Voy a dar un ejemplo absurdo. Si comparto una manera de escribir con IA, puede decir que conviene tener una lista de palabras que preferís no usar. Lo que no puede es traer la mía.
+Un ejemplo. A cualquiera que escribe con IA le conviene tener una lista de palabras que prefiere no usar. Esa idea la puedo pasar. Mi lista se queda conmigo, porque con mis palabras prohibidas el otro termina escribiendo como yo.
 
-Y hay algo más. Mi sistema está recontra complejo. Me la paso discutiendo con la IA, voy y vengo, a veces laburamos de una manera y a veces de otra, volvemos atrás y rehacemos. Ese es el camino que hice yo, y no tiene por qué hacerlo nadie más.
+Además, mi sistema está recontra complejo. Llegué ahí discutiendo con la IA, yendo y viniendo, rehaciendo cosas. Ese camino lo hice yo y nadie más tiene por qué hacerlo.
 
-Lo que quiero que le llegue a otra persona es el cambio de cabeza: empezar a laburar a través de la IA, delegándole hasta donde cada uno quiera. Con una carpeta que arranca limpia y que, de a poco, se va llenando con las reglas de esa persona.
+Entonces lo que comparto es una carpeta que arranca vacía de mí. Trae la organización y se va llenando con las reglas de quien la usa. Lo que me importa que le llegue a esa persona es el cambio de cabeza: empezar a laburar a través de la IA, delegándole hasta donde quiera.
 
-Sé que existe una palabra para esto y no me sale. Vaciarle los datos a algo y dejarle la forma. Si la sabés, avisame.
+Sé que existe una palabra para esto, para vaciarle los datos a algo y dejarle la forma, y no me sale. Si la sabés, avisame.
