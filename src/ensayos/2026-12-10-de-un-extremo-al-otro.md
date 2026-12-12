@@ -16,4 +16,6 @@ Entonces aprendí a avisarle antes de comentar. Le digo: estamos charlando. Nece
 
 Un trabajo largo mejora de a poco. Casi siempre lo que sirve es quedarse con lo bueno de lo que había y sumarle lo bueno de la idea nueva.
 
-Así que cuando trabajes algo largo con IA, antes de opinar decile si le estás encargando que lo rehaga o si estás pensando en voz alta.
+Así que cuando trabajes algo largo con IA, y más todavía con un modelo avanzado o con el nivel de pensamiento alto, aclarale si estás pensando en voz alta o si de verdad le estás pidiendo que corrija algo.
+
+Sobre todo si sos de los que a la IA le hablan en vez de escribirle. Hablando, uno piensa en voz alta todo el tiempo.
