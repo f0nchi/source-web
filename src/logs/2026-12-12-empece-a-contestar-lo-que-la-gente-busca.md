@@ -2,6 +2,7 @@
 title: "Empecé a contestar lo que la gente busca"
 date: "2026-12-12"
 status: "STATUS_OK"
+id: "SRC-0098"
 ---
 
 Esta semana miré por primera vez con mi IA qué escribe la gente en Google antes de llegar al sitio de Ideas Aumentadas. Son preguntas concretas: qué es una skill, qué es un agente, cómo se le escribe un brief a una IA.

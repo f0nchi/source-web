@@ -2,6 +2,7 @@
 title: "Le pedí a una IA que mire videos por otra"
 date: "2026-11-26"
 status: "STATUS_OK"
+id: "SRC-0092"
 ---
 
 La IA con la que laburo todos los días no mira videos. Para ver uno tiene que bajarlo y sacarle capturas, y con eso mi computadora queda casi inutilizada: se pone lentísima y el ventilador se dispara a morir.

@@ -2,6 +2,7 @@
 title: "Un posteo sobre un evento necesita una idea"
 date: "2026-12-04"
 status: "STATUS_OK"
+id: "SRC-0094"
 ---
 
 Esta semana tuve que escribir el posteo de cierre de un evento con clientes: una tarde en simuladores de carrera.

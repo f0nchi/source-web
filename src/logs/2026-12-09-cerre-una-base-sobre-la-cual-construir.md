@@ -2,6 +2,7 @@
 title: "Cerré una base sobre la cual construir"
 date: "2026-12-09"
 status: "STATUS_OK"
+id: "SRC-0096"
 ---
 
 Hace once meses que vengo mejorando la carpeta desde la que trabaja mi IA, la misma que [comparto](https://www.ideasaumentadas.com.ar/trama/) para que otros la usen con la suya. Todos los meses le tocaba algo. Hoy la cerré: esta es la base, y lo que venga se construye arriba.

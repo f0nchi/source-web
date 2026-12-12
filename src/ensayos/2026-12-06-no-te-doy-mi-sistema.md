@@ -1,6 +1,7 @@
 ---
 title: "No te doy mi sistema"
 date: "2026-12-06"
+id: "SRC-0095"
 ---
 
 Una fábrica de electrodomésticos puede vender con su marca o fabricar para que otro le ponga la suya. La heladera es la misma. Lo que hay en la puerta es de quien la vende.

@@ -1,6 +1,7 @@
 ---
 title: "Que existan cien"
 date: "2026-11-24"
+id: "SRC-0091"
 ---
 
 La semana pasada me pasé varias horas mirando charlas de una empresa que está construyendo algo muy parecido a lo que quiero construir yo. Tienen equipo, inversión y un desarrollo que yo, por una cuestión de dimensiones, no podría hacer a ese nivel.

@@ -1,6 +1,7 @@
 ---
 title: "De un extremo al otro"
 date: "2026-12-10"
+id: "SRC-0097"
 ---
 
 Le digo a la IA que la firma de mis mails quedó muy grande, y me devuelve una tarjetita. Le digo que ahora está muy chica, y aparece todo amontonado. Recién a la tercera llegamos a un término medio.

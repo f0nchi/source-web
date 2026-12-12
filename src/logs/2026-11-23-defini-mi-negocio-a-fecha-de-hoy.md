@@ -2,6 +2,7 @@
 title: "Definí mi negocio a fecha de hoy"
 date: "2026-11-23"
 status: "STATUS_OK"
+id: "SRC-0090"
 ---
 
 Esta semana me senté a definir mi modelo de negocio. A fecha de hoy, porque puede ir cambiando y, mirando mi historial, seguro va a cambiar.

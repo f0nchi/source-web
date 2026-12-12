@@ -2,6 +2,7 @@
 title: "Conté las reglas de escritura de mi sistema"
 date: "2026-11-30"
 status: "STATUS_OK"
+id: "SRC-0093"
 ---
 
 Hoy le pedí a mi IA que contara cuántas reglas de escritura tiene mi sistema. Dio 22 archivos y unas 316 indicaciones. Para escribir un solo posteo lee unas 70.
