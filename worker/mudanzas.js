@@ -10,6 +10,11 @@ export const MUDANZAS = {
     '/log/2026-11-19-ordene-los-posteos-por-lo-que-el-lector-ya-sabe': '/log/2026-11-19-estoy-usando-todo-lo-que-se-mas-que-nunca',
     '/log/2026-11-19-use-algo-que-aprendi-de-publicidad': '/log/2026-11-19-estoy-usando-todo-lo-que-se-mas-que-nunca',
     '/log/2026-11-19-estoy-usando-todo-lo-que-soy-mas-que-nunca': '/log/2026-11-19-estoy-usando-todo-lo-que-se-mas-que-nunca',
+    '/log/2026-12-29-lo-que-pensaba-en-abril': '/log/2026-12-29-la-pregunta-que-me-llevo-a-2027',
+    '/log/2026-12-18-dos-techos-de-madera': '/log/2026-12-18-la-idea-del-jueves-a-la-tarde',
+    '/log/2026-12-18-esta-vez': '/log/2026-12-18-la-idea-del-jueves-a-la-tarde',
+    '/log/2026-12-22-veinte-minutos-para-contestar': '/log/2026-12-22-empece-con-claude-y-segui-con-codex',
+    '/log/2026-12-22-a-quien-le-estoy-haciendo-publicidad': '/log/2026-12-22-empece-con-claude-y-segui-con-codex',
 };
 
 export function mudanza(pathname) {

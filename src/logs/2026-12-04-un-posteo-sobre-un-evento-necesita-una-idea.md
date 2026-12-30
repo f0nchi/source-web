@@ -5,10 +5,14 @@ status: "STATUS_OK"
 id: "SRC-0094"
 ---
 
-Esta semana tuve que escribir el posteo de cierre de un evento con clientes: una tarde en simuladores de carrera.
+Si me mandás doscientas fotos de un evento al que fui, es muy probable que mire las doscientas. Sobre todo si voy por la 199 y todavía no me encontré.
 
-La IA me traía la crónica. Cuántos fuimos, qué hicimos, cómo estuvo. Bien escrita, y sin nada para decir. Le pasa a cualquiera que escribe sobre un evento, con IA o sin IA, porque contar lo que pasó es lo que sale primero.
+Ahora, ¿cuántas fotos de un evento al que no fuiste tenés ganas de ver?
 
-Quedó otra cosa. En la Fórmula 1, después de la bandera a cuadros, los equipos se ponen a revisar la carrera y a preparar la que viene. De eso habló el posteo: de cerrar el año así.
+Esta semana, mientras escribíamos con la IA el posteo que iba a acompañar las fotos de un encuentro con clientes, me cansé de decirle que lo que me estaba dando era una crónica.
 
-En publicidad a eso le decimos tener una idea. La IA escribe con lo que le des, y si le das un evento, te lo cuenta. La idea la traés vos.
+Y me quedé pensando en una de esas frases que los que trabajamos en comunicación escribimos desde mucho antes de que existiera la inteligencia artificial. «Se generó un intercambio muy enriquecedor entre los asistentes».
+
+Bueno, ¿qué se dijeron?
+
+A lo mejor, si me contás eso, me quedo a leer el posteo de un evento al que no fui.
